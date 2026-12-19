@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Rebuild skills/file-shepherd.skill from skills/file-shepherd/.
-# The folder is the source of truth. The .skill zip is the artifact npx installs.
+# The folder is the source of truth, and npx installs the folder. The .skill zip is for upload to claude.ai.
 # Run this after editing anything under skills/file-shepherd/.
 set -euo pipefail
 

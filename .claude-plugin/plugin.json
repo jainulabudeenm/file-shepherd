@@ -1,6 +1,6 @@
 {
   "name": "file-shepherd",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Sorts years of files across old drives into one checked home with 3 copies. Maps every drive, finds twins by bytes, moves only what you ticked, and never deletes a file without a byte-identical twin elsewhere.",
   "author": { "name": "Zain", "url": "https://github.com/jainulabudeenm" }
 }
