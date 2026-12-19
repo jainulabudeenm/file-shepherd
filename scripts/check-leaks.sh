@@ -12,7 +12,9 @@ status=0
 # author attribution legitimately carries the maintainer's name and handle.
 # ponytail: find-based globbing, fine at this repo size.
 scoped_files() {
-  find "$ROOT/skills" "$ROOT/tests" -type f \( -name '*.md' -o -name '*.py' -o -name '*.tsv' \) 2>/dev/null
+  find "$ROOT/skills" "$ROOT/commands" -type f \( -name '*.md' -o -name '*.py' -o -name '*.tsv' \) 2>/dev/null
+  find "$ROOT/tests" -type f -name '*.py' 2>/dev/null
+  [ -f "$ROOT/profile.example.md" ] && echo "$ROOT/profile.example.md"
   return 0
 }
 

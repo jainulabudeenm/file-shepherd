@@ -40,7 +40,13 @@ Then it sets up a small habit: one inbox, one ticked list a week, and a few date
 
 ## Install
 
-In Claude Code, as a plugin:
+In Claude Code, as a plugin, in one step (Claude Code 2.1.275 or later):
+
+```
+/plugin install file-shepherd --marketplace jainulabudeenm/file-shepherd
+```
+
+Or in two steps:
 
 ```
 /plugin marketplace add jainulabudeenm/file-shepherd
