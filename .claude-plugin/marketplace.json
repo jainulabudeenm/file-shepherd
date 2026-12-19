@@ -1,11 +1,11 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
-  "name": "drive-keeper",
+  "name": "file-shepherd",
   "description": "A careful file-sorting and backup skill: maps, byte twins, ticked lists, 3 copies, drive health.",
   "owner": { "name": "Zain", "url": "https://github.com/jainulabudeenm" },
   "plugins": [
     {
-      "name": "drive-keeper",
+      "name": "file-shepherd",
       "description": "Sorts messy drives into one home and keeps a master, a mirror and an encrypted cloud copy the same. Nothing moves without your tick; nothing is deleted without a twin.",
       "source": "./",
       "category": "productivity"

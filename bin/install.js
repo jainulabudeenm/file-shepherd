@@ -4,13 +4,13 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 
-const SKILL_NAME = 'drive-keeper';
+const SKILL_NAME = 'file-shepherd';
 const SKILL_FILE = path.join(__dirname, '..', 'skills', `${SKILL_NAME}.skill`);
 
 const args = process.argv.slice(2);
 const isProject = args.includes('--project') || args.includes('-p');
 
-console.log(`\ndrive-keeper installer\n`);
+console.log(`\nfile-shepherd installer\n`);
 
 if (!fs.existsSync(SKILL_FILE)) {
   console.error('Skill file not found in package. Try reinstalling.');
@@ -63,7 +63,7 @@ console.log(`   It maps every drive, finds twins by bytes, and plans moves you t
 console.log(`   Nothing moves or goes without your yes, and nothing is deleted without a twin`);
 
 console.log(`\nOr install it as a plugin in Claude Code:`);
-console.log(`  /plugin marketplace add jainulabudeenm/drive-keeper`);
-console.log(`  /plugin install drive-keeper`);
+console.log(`  /plugin marketplace add jainulabudeenm/file-shepherd`);
+console.log(`  /plugin install file-shepherd`);
 
-console.log(`\nTo update later: npx drive-keeper@latest\n`);
+console.log(`\nTo update later: npx file-shepherd@latest\n`);

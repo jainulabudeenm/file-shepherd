@@ -1,4 +1,4 @@
-# Drive Keeper
+# File Shepherd
 
 A Claude skill that sorts years of files spread over old drives into one checked home, keeps 3
 copies of it, and helps you never do the big cleanup again.
@@ -43,14 +43,14 @@ Then it sets up a small habit: one inbox, one ticked list a week, and a few date
 In Claude Code, as a plugin:
 
 ```
-/plugin marketplace add jainulabudeenm/drive-keeper
-/plugin install drive-keeper
+/plugin marketplace add jainulabudeenm/file-shepherd
+/plugin install file-shepherd
 ```
 
 Or from npm, for Claude Code or Claude.ai:
 
 ```
-npx drive-keeper
+npx file-shepherd
 ```
 
 Add `--project` to install into the current repo instead of your home folder.
@@ -63,9 +63,9 @@ dying?". It starts by mapping, never by deleting.
 The scripts also work on their own. They are plain Python 3 with nothing to install:
 
 ```
-python3 skills/drive-keeper/scripts/map_drive.py /Volumes/MyDrive maps/mydrive.tsv
-python3 skills/drive-keeper/scripts/find_file.py tax 2019 --maps maps
-python3 skills/drive-keeper/scripts/twins.py twins.tsv /Volumes/MyDrive /Volumes/OldDrive
+python3 skills/file-shepherd/scripts/map_drive.py /Volumes/MyDrive maps/mydrive.tsv
+python3 skills/file-shepherd/scripts/find_file.py tax 2019 --maps maps
+python3 skills/file-shepherd/scripts/twins.py twins.tsv /Volumes/MyDrive /Volumes/OldDrive
 ```
 
 Drive health needs `smartmontools` (`brew install smartmontools`).

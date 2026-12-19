@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the drive-keeper scripts. Each test builds its own temp folders.
+"""Tests for the file-shepherd scripts. Each test builds its own temp folders.
 
 run: python3 -I tests/test_scripts.py
 """
@@ -10,7 +10,7 @@ import tempfile
 import unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-S = os.path.join(HERE, '..', 'skills', 'drive-keeper', 'scripts')
+S = os.path.join(HERE, '..', 'skills', 'file-shepherd', 'scripts')
 
 
 def run(script, *args, cwd=None):

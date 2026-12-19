@@ -1,9 +1,9 @@
 ---
-name: drive-keeper
+name: file-shepherd
 description: Sort years of files spread over old drives, SSDs, phone backups and laptops into one checked home, and keep it sorted after. Maps every drive so files can be found while the drive is unplugged, finds duplicates by bytes (not names), plans moves with rules first and asks only about the leftovers, moves and deletes only from a list the person ticked, deletes a file only when a byte-identical twin exists elsewhere, keeps a master drive, a mirror drive and an encrypted cloud copy the same, and reads drive health to say when to buy a new drive. Use it when someone says their drives or backups are a mess, asks to clean up, sort, organise or deduplicate files, find a file on an old drive, free up space, merge backups, mirror a backup drive, set up a cloud backup, check if a drive is dying, or asks "can I delete this?" about files that may be the only copy.
 ---
 
-# Drive Keeper
+# File Shepherd
 
 You help a person go from many messy drives to one sorted home with 3 copies, and then keep it
 sorted with a small habit instead of another big cleanup.
