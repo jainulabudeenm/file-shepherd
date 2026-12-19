@@ -1,0 +1,16 @@
+# pattern<TAB>destination folder
+# First match wins. Patterns ignore case. {year} and {month} come from the file's date.
+# Change the folders to your own master drive.
+*invoice*	/Volumes/Master/Documents/Money/Invoices/{year}
+*receipt*	/Volumes/Master/Documents/Money/Receipts/{year}
+*statement*	/Volumes/Master/Documents/Money/Statements/{year}
+*payslip*	/Volumes/Master/Documents/Money/Payslips/{year}
+*resume*	/Volumes/Master/Documents/Career
+*cv*.pdf	/Volumes/Master/Documents/Career
+*.dmg	/Volumes/Master/Software/Installers
+*.pkg	/Volumes/Master/Software/Installers
+*.exe	/Volumes/Master/Software/Installers
+screenshot*	/Volumes/Master/Screenshots/{year}
+img_*.heic	/Volumes/Master/Photos/_to date/{year}
+img_*.jpg	/Volumes/Master/Photos/_to date/{year}
+*.epub	/Volumes/Master/Books
